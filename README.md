@@ -1,3 +1,8 @@
+> **Moved.** This extension is now bundled with
+> [oh-my-tau](https://github.com/tkoyama010/oh-my-tau): `uv tool install oh-my-tau`
+> brings it along, and there is nothing left to install by URL. This repository is
+> archived and kept for the history.
+
 # tau-rtk
 
 RTK extension for [Tau](https://github.com/huggingface/tau) coding agent — rewrites bash commands to use [rtk](https://github.com/rtk-ai/rtk) for token savings.
